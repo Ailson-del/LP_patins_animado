@@ -3,7 +3,6 @@ section.hero{
   width: 100%;
   padding: 2.5rem 2rem;
   margin-inline: auto;
-
   display: flex;
   align-items: center;
   overflow: hidden;
@@ -210,3 +209,9 @@ section.hero{
       transform: translatey(-15rem);
     }
   }
+@media (max-width: 660px) {
+  section.hero,
+  .buttons{
+    flex-direction: column-reverse;
+  }
+}
