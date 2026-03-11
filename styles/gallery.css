@@ -2,7 +2,6 @@ section.galery{
   width: 100%;
   max-width: 80rem;
   padding: 2.5rem 2rem;
-
   margin-inline: auto;
 
   & header{
@@ -111,4 +110,23 @@ section.galery{
     opacity: 0;
     transform: translateY(100%);
   }
+}
+
+@media(max-width: 40rem){
+  section.galery{
+  width: 100%;
+  padding: 2rem 1.5rem;
+  margin-inline: auto;
+
+    & .content{
+    margin-top: 2rem;
+    display: grid;
+    grid-template-areas:
+    "A" 
+    "B"
+    "C" 
+    "D";
+    gap: 2rem;
+  }
+}
 }
